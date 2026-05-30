@@ -35,7 +35,7 @@ export default function Home() {
     <div className={styles.page}>
       {/* Header */}
       <div className={styles.header}>
-        <div className={styles.badge}>Қурувчи устага</div>
+        <div className={styles.badge}>Уста Алла учун!</div>
         <h1 className={styles.title}>Ҳисоблагич</h1>
         <p className={styles.tagline}>Қурилиш ҳисоблари тез ва аниқ</p>
       </div>
