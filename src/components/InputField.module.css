@@ -1,0 +1,34 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3a3a3c;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: #1c1c1e;
+  border: 1.5px solid #e5e5ea;
+  border-radius: 11px;
+  outline: none;
+  transition: border-color 0.18s, background 0.18s;
+}
+
+.input::placeholder {
+  color: #c7c7cc;
+  font-weight: 400;
+}

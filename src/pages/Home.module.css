@@ -1,0 +1,113 @@
+.page {
+  min-height: 100%;
+  padding-bottom: 40px;
+  background: #f2f2f7;
+}
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid #e5e5ea;
+  padding: 28px 20px 22px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.badge {
+  display: inline-block;
+  background: #f2f2f7;
+  color: #8e8e93;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 900;
+  color: #1c1c1e;
+  letter-spacing: -0.5px;
+}
+
+.tagline {
+  font-size: 13px;
+  color: #8e8e93;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.list {
+  padding: 16px 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: #8e8e93;
+  letter-spacing: 0.06em;
+  padding: 4px 4px 2px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fff;
+  border: none;
+  border-radius: 16px;
+  padding: 15px 16px;
+  text-align: left;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.07), 0 0 0 0.5px rgba(0,0,0,0.04);
+  transition: transform 0.12s, box-shadow 0.12s;
+  width: 100%;
+  animation: slideUp 0.3s ease both;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.btn:active {
+  transform: scale(0.97);
+  box-shadow: 0 0 0 0.5px rgba(0,0,0,0.04);
+}
+
+.iconWrap {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.btnText {
+  flex: 1;
+  min-width: 0;
+}
+
+.btnName {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1c1c1e;
+}
+
+.btnDesc {
+  font-size: 12px;
+  color: #8e8e93;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.chevron {
+  flex-shrink: 0;
+}

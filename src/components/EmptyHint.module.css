@@ -1,0 +1,16 @@
+.hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #c7c7cc;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.icon {
+  font-size: 16px;
+  opacity: 0.6;
+}
